@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yanagi | Biodata</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+/* COLORS - change these to restyle the whole page */
+:root {
+  --violet: #3B1E8F;   /* left side */
+  --coral:  #FF5D73;
+  --teal:   #12BFA8;
+  --sun:    #FFC53D;
+  --lilac:  #F5F0FF;   /* page background */
+  --ink:    #1E1536;   /* text */
+  --font: "Bricolage Grotesque", Arial, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font); color: var(--ink); background: var(--lilac); line-height: 1.6; padding: 4vw 3vw; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+/* The biodata sheet */
+.sheet { max-width: 980px; margin: 0 auto; display: grid; grid-template-columns: 320px 1fr; border-radius: 28px; overflow: hidden; background: white; box-shadow: 0 20px 50px rgba(59, 30, 143, 0.2); }
+
+/* Left side */
+.side { background: linear-gradient(170deg, var(--violet) 0%, #5B2FC4 100%); color: white; padding: 40px 28px; }
+.photo { width: 150px; height: 150px; border-radius: 50%; margin: 0 auto 22px; display: grid; place-items: center; font-size: 4.5rem; font-weight: 800; color: var(--violet); background: var(--sun); border: 6px solid var(--coral); overflow: hidden; }
+.photo img { width: 100%; height: 100%; object-fit: cover; }
+.side h1 { font-size: 2.2rem; line-height: 1.1; text-align: center; }
+.tagline { text-align: center; margin: 8px 0 28px; color: #E4D9FF; }
+.side h2 { font-size: 1.15rem; color: var(--sun); margin: 24px 0 10px; }
+.side dl div { margin-bottom: 12px; }
+.side dt { font-size: 0.85rem; color: #CDBEF5; }
+.side dd { font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
+.chips li { background: rgba(255,255,255,0.16); padding: 4px 14px; border-radius: 999px; font-size: 0.95rem; }
+
+/* Right side */
+.main { padding: 40px 38px; }
+.main section { margin-bottom: 30px; }
+.main h2 { font-size: 1.5rem; color: var(--violet); display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.main h2::before { content: ""; width: 14px; height: 34px; border-radius: 8px; background: var(--coral); }
+.main section:nth-child(2) h2::before { background: var(--teal); }
+.main section:nth-child(3) h2::before { background: var(--sun); }
+.main section:nth-child(4) h2::before { background: var(--violet); }
+.main p { max-width: 62ch; }
+
+.hobbies { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; list-style: none; }
+.hobbies li { border-radius: 18px; padding: 16px 10px; text-align: center; font-weight: 600; }
+.hobbies span { display: block; font-size: 2rem; }
+.hobbies li:nth-child(1) { background: #DDF8F3; }
+.hobbies li:nth-child(2) { background: #FFE3E7; }
+.hobbies li:nth-child(3) { background: #FFF1CC; }
+
+.timeline { border-left: 4px solid var(--teal); padding-left: 18px; }
+.timeline strong { display: block; }
+
+/* Parts you should fill in */
+.fill { border-bottom: 2px dashed var(--coral); }
+
+.print-button { display: block; margin: 24px auto 0; background: var(--coral); color: white; border: none; border-radius: 999px; padding: 12px 30px; font: inherit; font-weight: 700; cursor: pointer; }
+.print-button:hover { background: var(--violet); }
+:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+
+@media (max-width: 760px) {
+  .sheet { grid-template-columns: 1fr; }
+  .hobbies { grid-template-columns: 1fr; }
+  .main { padding: 30px 24px; }
+}
+@media print {
+  body { background: white; padding: 0; }
+  .sheet { box-shadow: none; border-radius: 0; }
+  .print-button { display: none; }
+}
+  </style>
+</head>
+<body>
+
+  <main class="sheet">
+
+    <!-- LEFT SIDE: photo and personal details -->
+    <aside class="side">
+      <!-- To use your photo: replace the letter Y with <img src="my-photo.jpg" alt="Photo of Yanagi"> -->
+      <div class="photo">Y</div>
+      <h1>Yanagi</h1>
+      <p class="tagline">Student, volleyball player and artist</p>
+
+      <h2>Personal details</h2>
+      <dl>
+        <div><dt>Date of birth</dt><dd class="fill">Add your date of birth</dd></div>
+        <div><dt>City</dt><dd class="fill">Add your city</dd></div>
+        <div><dt>Email</dt><dd class="fill">Add your email</dd></div>
+      </dl>
+
+      <h2>Languages</h2>
+      <ul class="chips">
+        <li>English</li>
+        <li class="fill">Add more</li>
+      </ul>
+
+      <h2>Skills</h2>
+      <ul class="chips">
+        <li>Drawing</li>
+        <li>Teamwork</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+    </aside>
+
+    <!-- RIGHT SIDE: main story -->
+    <div class="main">
+      <section>
+        <h2>About me</h2>
+        <p>Hi, I am Yanagi. I am a student who loves volleyball, drawing and reading novels. I enjoy team sports and I like turning my ideas into pictures. I am new to coding, and I am learning a little more every day.</p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="timeline">
+          <strong class="fill">Add your school or college name</strong>
+          <span class="fill">Add your course and year</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Hobbies</h2>
+        <ul class="hobbies">
+          <li><span>🏐</span>Volleyball</li>
+          <li><span>🎨</span>Drawing</li>
+          <li><span>📚</span>Reading novels</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <div class="timeline">
+          <strong>My personal website</strong>
+          <span>My first coding project, made with HTML, CSS and JavaScript. It has a homepage, an About me part, my hobbies and a contact form.</span>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <button class="print-button" onclick="window.print()">Print or save as PDF</button>
+
+</body>
+</html>
